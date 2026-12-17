@@ -16,7 +16,7 @@ La nouvelle version est en ligne une à deux minutes après le `git push`.
 ## Adresse du site
 
 - Adresse GitHub, active dès la création : https://sacha-nemo.github.io/linksdrive-holding-website/
-- Adresse définitive : https://linksdriveholding.com (domaine relié le 17/12/2026 ; l'adresse GitHub y redirige).
+- Adresse principale : https://www.linksdriveholding.com (depuis le 17/12/2026). https://linksdriveholding.com et l'adresse GitHub y redirigent.
 
 ## Domaine linksdriveholding.com (relié le 17/12/2026)
 
@@ -27,7 +27,7 @@ Le domaine est enregistré chez Squarespace Domains (achat par Google Workspace,
 3. Ajouter un CNAME pour l'hôte `www` vers `sacha-nemo.github.io`.
 4. Ne pas toucher aux enregistrements Google (MX `smtp.google.com` et TXT `v=spf1 include:_spf.google.com ~all`) : ce sont eux qui font fonctionner la messagerie.
 
-Ensuite, côté GitHub : fichier `CNAME` contenant `linksdriveholding.com`, puis activation de HTTPS dans Settings > Pages (le certificat arrive en une heure au plus).
+Ensuite, côté GitHub : fichier `CNAME` contenant `www.linksdriveholding.com` (adresse principale ; le domaine nu redirige vers www), puis activation de HTTPS dans Settings > Pages (le certificat arrive en une heure au plus).
 
 ## Confidentialité
 
