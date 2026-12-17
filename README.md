@@ -16,9 +16,9 @@ La nouvelle version est en ligne une à deux minutes après le `git push`.
 ## Adresse du site
 
 - Adresse GitHub, active dès la création : https://sacha-nemo.github.io/linksdrive-holding-website/
-- Adresse définitive : https://linksdriveholding.com, une fois le domaine relié (voir ci-dessous).
+- Adresse définitive : https://linksdriveholding.com (domaine relié le 17/12/2026 ; l'adresse GitHub y redirige).
 
-## Relier le domaine linksdriveholding.com
+## Domaine linksdriveholding.com (relié le 17/12/2026)
 
 Le domaine est enregistré chez Squarespace Domains (achat par Google Workspace, compte sacha@linksdriveholding.com). Dans Squarespace Domains, rubrique DNS du domaine :
 
